@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                /* Which JavaScript version we want to compile to */
+    "module": "commonjs",              /* Module system used by Node.js */
+    "rootDir": "./src",                /* Where our TypeScript files reside */
+    "outDir": "./dist",                /* Where the compiled JavaScript files will be saved */
+    "strict": true,                    /* Enables TypeScript's strict rules (best) */
+    "esModuleInterop": true,           /* Enables compatibility between CommonJS and ES modules */
+    "skipLibCheck": true,              /* Skips dependency type-checking (for speed) */
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"],             /* Compile all .ts files in the 'src' folder */
+  "exclude": ["node_modules"]          /* Exclude 'node_modules' from compilation */
+}
